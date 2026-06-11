@@ -1,0 +1,29 @@
+# IDE
+.vscode/
+
+# Dataset
+real_and_fake_face_detection/
+
+# Gesture data
+guesture/
+
+# Model weights
+*.h5
+*.keras
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+env/
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/secrets.toml
